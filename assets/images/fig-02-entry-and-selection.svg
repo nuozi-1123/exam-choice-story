@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="#fffdf8" stroke="#d9d2c5" stroke-width="3"/>
+  <text x="130" y="170" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#b6402f" font-weight="700">图 02 · 报名端与选拔端</text>
+  <text x="130" y="245" font-family="Arial,'PingFang SC',sans-serif" font-size="58" fill="#15202b" font-weight="700">热度与难度，不是一回事</text>
+  <rect x="130" y="330" width="640" height="390" rx="20" fill="#f3ddd6"/>
+  <rect x="830" y="330" width="640" height="390" rx="20" fill="#dcebf0"/>
+  <text x="450" y="405" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="34" fill="#b6402f" font-weight="700">考研</text>
+  <text x="1150" y="405" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="34" fill="#285f7a" font-weight="700">国考</text>
+  <text x="450" y="500" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#5e6b78">报名人数下降</text>
+  <text x="450" y="560" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#5e6b78">粗口径录取率上升</text>
+  <text x="1150" y="500" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#5e6b78">过审人数上升</text>
+  <text x="1150" y="560" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#5e6b78">录用率降至约 1.0%</text>
+  <text x="800" y="790" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">图片占位：请用正式对照图替换，预测数据须标“预测”</text>
+</svg>

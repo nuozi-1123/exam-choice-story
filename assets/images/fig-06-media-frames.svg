@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="#fffdf8" stroke="#d9d2c5" stroke-width="3"/>
+  <text x="130" y="170" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#b6402f" font-weight="700">图 06 · 媒介框架编码</text>
+  <text x="130" y="245" font-family="Arial,'PingFang SC',sans-serif" font-size="58" fill="#15202b" font-weight="700">同一现象，不同解释</text>
+  <g font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#15202b">
+    <text x="190" y="380">就业压力</text><text x="190" y="480">学历回报</text><text x="190" y="580">稳定偏好</text><text x="190" y="680">个人努力</text>
+  </g>
+  <g fill="#dcebf0">
+    <rect x="430" y="340" width="700" height="55" rx="10"/>
+    <rect x="430" y="440" width="560" height="55" rx="10"/>
+    <rect x="430" y="540" width="620" height="55" rx="10"/>
+    <rect x="430" y="640" width="430" height="55" rx="10"/>
+  </g>
+  <rect x="1180" y="330" width="260" height="360" rx="18" fill="#f5e7c8"/>
+  <text x="1310" y="400" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="25" fill="#a56b19" font-weight="700">待采集</text>
+  <text x="1310" y="460" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">样本与时间窗</text>
+  <text x="1310" y="505" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">编码规则</text>
+  <text x="1310" y="550" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">信度检验</text>
+  <text x="130" y="770" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">图片占位：此处不得用现有考试数据推算，须另做媒介内容分析</text>
+</svg>

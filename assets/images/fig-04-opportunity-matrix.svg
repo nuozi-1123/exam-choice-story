@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="#fffdf8" stroke="#d9d2c5" stroke-width="3"/>
+  <text x="130" y="170" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#b6402f" font-weight="700">图 04 · 地区机会矩阵</text>
+  <text x="130" y="245" font-family="Arial,'PingFang SC',sans-serif" font-size="58" fill="#15202b" font-weight="700">报名多，不等于最难考</text>
+  <line x1="220" y1="700" x2="1420" y2="700" stroke="#15202b" stroke-width="4"/>
+  <line x1="220" y1="700" x2="220" y2="330" stroke="#15202b" stroke-width="4"/>
+  <line x1="820" y1="700" x2="820" y2="330" stroke="#d9d2c5" stroke-width="2" stroke-dasharray="10 8"/>
+  <line x1="220" y1="500" x2="1420" y2="500" stroke="#d9d2c5" stroke-width="2" stroke-dasharray="10 8"/>
+  <circle cx="1160" cy="570" r="58" fill="#b6402f" fill-opacity=".35" stroke="#b6402f" stroke-width="4"/>
+  <circle cx="430" cy="410" r="42" fill="#285f7a" fill-opacity=".3" stroke="#285f7a" stroke-width="4"/>
+  <circle cx="720" cy="610" r="50" fill="#a56b19" fill-opacity=".25" stroke="#a56b19" stroke-width="4"/>
+  <text x="820" y="760" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="24" fill="#5e6b78">报名人数 →</text>
+  <text x="170" y="510" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="24" fill="#5e6b78" transform="rotate(-90 170 510)">竞争比 →</text>
+  <rect x="1160" y="330" width="240" height="100" rx="14" fill="#f3ddd6"/>
+  <text x="1280" y="395" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="24" fill="#b6402f" font-weight="700">图片占位</text>
+</svg>

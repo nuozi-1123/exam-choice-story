@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="#fffdf8" stroke="#d9d2c5" stroke-width="3"/>
+  <text x="130" y="170" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#b6402f" font-weight="700">图 07 · 数据覆盖与口径</text>
+  <text x="130" y="245" font-family="Arial,'PingFang SC',sans-serif" font-size="58" fill="#15202b" font-weight="700">没有数据，也是一种信息</text>
+  <g font-family="Arial,'PingFang SC',sans-serif" font-size="20" fill="#5e6b78">
+    <text x="280" y="335">2020</text><text x="450" y="335">2021</text><text x="620" y="335">2022</text><text x="790" y="335">2023</text><text x="960" y="335">2024</text><text x="1130" y="335">2025</text><text x="1300" y="335">2026</text>
+  </g>
+  <g>
+    <rect x="260" y="370" width="1120" height="330" rx="8" fill="#f0ece3"/>
+    <g fill="#285f7a" fill-opacity=".78">
+      <rect x="275" y="385" width="140" height="38" rx="4"/><rect x="445" y="385" width="140" height="38" rx="4"/><rect x="615" y="385" width="140" height="38" rx="4"/><rect x="785" y="385" width="140" height="38" rx="4"/><rect x="955" y="385" width="140" height="38" rx="4"/><rect x="1125" y="385" width="140" height="38" rx="4"/><rect x="1295" y="385" width="70" height="38" rx="4"/>
+      <rect x="275" y="435" width="140" height="38" rx="4"/><rect x="445" y="435" width="140" height="38" rx="4"/><rect x="615" y="435" width="140" height="38" rx="4"/><rect x="785" y="435" width="140" height="38" rx="4"/><rect x="955" y="435" width="140" height="38" rx="4"/><rect x="1125" y="435" width="140" height="38" rx="4"/>
+      <rect x="275" y="485" width="140" height="38" rx="4"/><rect x="445" y="485" width="140" height="38" rx="4"/><rect x="615" y="485" width="140" height="38" rx="4"/><rect x="785" y="485" width="140" height="38" rx="4"/><rect x="955" y="485" width="140" height="38" rx="4"/><rect x="1125" y="485" width="140" height="38" rx="4"/><rect x="1295" y="485" width="70" height="38" rx="4"/>
+    </g>
+  </g>
+  <rect x="260" y="740" width="24" height="24" rx="4" fill="#285f7a"/>
+  <text x="300" y="760" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">已公布 147 格</text>
+  <rect x="560" y="740" width="24" height="24" rx="4" fill="#f0ece3" stroke="#d9d2c5"/>
+  <text x="600" y="760" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">未公布 70 格</text>
+  <text x="900" y="760" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#b6402f" font-weight="700">图片占位：请替换为正式覆盖矩阵</text>
+</svg>

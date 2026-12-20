@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="#fffdf8" stroke="#d9d2c5" stroke-width="3"/>
+  <text x="130" y="170" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#b6402f" font-weight="700">图 03 · 相对规模</text>
+  <text x="130" y="245" font-family="Arial,'PingFang SC',sans-serif" font-size="58" fill="#15202b" font-weight="700">增长的分母，变化的结构</text>
+  <text x="130" y="320" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#5e6b78">柱：高校毕业生规模　线：每 100 名毕业生对应的报名规模</text>
+  <g fill="#e9e2d5">
+    <rect x="190" y="510" width="110" height="190" rx="8"/>
+    <rect x="370" y="490" width="110" height="210" rx="8"/>
+    <rect x="550" y="430" width="110" height="270" rx="8"/>
+    <rect x="730" y="405" width="110" height="295" rx="8"/>
+    <rect x="910" y="395" width="110" height="305" rx="8"/>
+    <rect x="1090" y="380" width="110" height="320" rx="8"/>
+    <rect x="1270" y="360" width="110" height="340" rx="8"/>
+  </g>
+  <text x="130" y="760" font-family="Arial,'PingFang SC',sans-serif" font-size="22" fill="#5e6b78">图片占位：请替换为正式柱线组合图；副坐标轴须单独标注</text>
+  <rect x="130" y="620" width="260" height="100" rx="14" fill="#f5e7c8"/>
+  <text x="260" y="685" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="24" fill="#a56b19" font-weight="700">图片占位</text>
+</svg>

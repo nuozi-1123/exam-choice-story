@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#f7f4ed"/>
+  <rect x="70" y="70" width="1460" height="760" rx="28" fill="#fffdf8" stroke="#d9d2c5" stroke-width="3"/>
+  <text x="130" y="170" font-family="Arial,'PingFang SC',sans-serif" font-size="26" fill="#b6402f" font-weight="700">图 01 · 全国趋势</text>
+  <text x="130" y="245" font-family="Arial,'PingFang SC',sans-serif" font-size="58" fill="#15202b" font-weight="700">两条线，如何交叉？</text>
+  <text x="130" y="315" font-family="Arial,'PingFang SC',sans-serif" font-size="28" fill="#5e6b78">请在此替换为 2020—2026 年考研报名与国考过审人数双折线图</text>
+  <line x1="130" y1="380" x2="1470" y2="380" stroke="#d9d2c5" stroke-width="2"/>
+  <line x1="130" y1="700" x2="1470" y2="700" stroke="#d9d2c5" stroke-width="2"/>
+  <path d="M150 640 C360 620 500 390 700 430 C900 470 1050 610 1450 660" fill="none" stroke="#b6402f" stroke-width="9" stroke-dasharray="24 18" stroke-linecap="round"/>
+  <path d="M150 680 C420 620 680 560 880 470 C1080 380 1250 310 1450 260" fill="none" stroke="#285f7a" stroke-width="9" stroke-dasharray="24 18" stroke-linecap="round"/>
+  <rect x="1180" y="500" width="270" height="150" rx="16" fill="#f3ddd6"/>
+  <text x="1315" y="565" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="24" fill="#b6402f" font-weight="700">图片占位</text>
+  <text x="1315" y="605" text-anchor="middle" font-family="Arial,'PingFang SC',sans-serif" font-size="20" fill="#5e6b78">不要用于发布</text>
+  <text x="130" y="770" font-family="Arial,'PingFang SC',sans-serif" font-size="20" fill="#5e6b78">建议标注：2023 考研峰值 474 万｜2026 国考过审 371.8 万，首次反超考研报名 343 万</text>
+</svg>
