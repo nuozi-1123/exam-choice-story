@@ -354,20 +354,54 @@
 
     .embed-frame {
       width: 100%;
-      overflow: hidden;
+      overflow: visible;
       border-radius: 12px;
       background: #fff;
     }
-    .embed-frame > div,
     .embed-frame > iframe {
       width: 100% !important;
       min-width: 0 !important;
       border: 0 !important;
     }
+    .embed-frame > .flourish-embed {
+      width: 100% !important;
+      min-width: 0 !important;
+    }
     .embed-frame iframe {
       display: block;
       width: 100%;
       min-height: 420px;
+    }
+    .embed-scroll {
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      scrollbar-width: thin;
+    }
+    .embed-scroll::-webkit-scrollbar {
+      height: 8px;
+    }
+    .embed-scroll::-webkit-scrollbar-thumb {
+      border-radius: 999px;
+      background: #b9b1a3;
+    }
+    .embed-scroll::-webkit-scrollbar-track {
+      background: #eee8dc;
+    }
+    .scroll-hint {
+      display: none;
+      margin: 8px 4px 0;
+      color: var(--muted);
+      font-family: system-ui, -apple-system, "PingFang SC", sans-serif;
+      font-size: 12px;
+      text-align: right;
+    }
+    .bubble-embed #datawrapper-vis-n4MDN,
+    .bubble-embed #datawrapper-vis-n4MDN datawrapper-visualization,
+    .bubble-embed #datawrapper-vis-n4MDN iframe {
+      display: block !important;
+      min-width: 0 !important;
+      width: 100% !important;
     }
     .map-embed {
       overflow: visible;
@@ -375,15 +409,15 @@
     }
     .map-embed .flourish-embed {
       width: 100% !important;
-      min-height: 720px;
-      aspect-ratio: 16 / 10;
+      min-height: 780px;
+      aspect-ratio: auto;
     }
     .map-embed .flourish-embed iframe {
       display: block;
       width: 100% !important;
       min-width: 0 !important;
       height: 100% !important;
-      min-height: 720px;
+      min-height: 780px;
       border: 0 !important;
     }
     .two-col {
@@ -504,6 +538,19 @@
       .section-no { font-size: 34px; }
       .hero { padding-top: 56px; }
       .nav a { padding: 6px 9px; }
+      .embed-frame > iframe.wide-chart {
+        width: 900px !important;
+        min-width: 900px !important;
+      }
+      .bubble-embed #datawrapper-vis-n4MDN,
+      .bubble-embed #datawrapper-vis-n4MDN datawrapper-visualization,
+      .bubble-embed #datawrapper-vis-n4MDN iframe {
+        width: 760px !important;
+        min-width: 760px !important;
+      }
+      .scroll-hint {
+        display: block;
+      }
     }
     @media (max-width: 520px) {
       .metrics { grid-template-columns: 1fr; }
@@ -511,8 +558,8 @@
       .map-embed { padding: 0; }
       .map-embed .flourish-embed,
       .map-embed .flourish-embed iframe {
-        min-height: 520px;
-        aspect-ratio: 4 / 5;
+        min-height: 760px;
+        aspect-ratio: auto;
       }
       .nav { width: 100%; }
       .data-table { display: block; overflow-x: auto; }
@@ -641,7 +688,8 @@
 
         <figure class="reveal">
           <div class="figure-top"><span class="figure-id">图 04B / 2026年分省气泡图</span><span class="figure-format">Datawrapper · 气泡图</span></div>
-          <div class="embed-frame"><div style="min-height:1057px" id="datawrapper-vis-n4MDN"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/n4MDN/embed.js" charset="utf-8" data-target="#datawrapper-vis-n4MDN"></script><noscript><img src="https://datawrapper.dwcdn.net/n4MDN/full.png" alt="2026年国考分省气泡图 (散点图)" /></noscript></div></div>
+          <div class="embed-frame embed-scroll bubble-embed"><div style="min-height:1057px" id="datawrapper-vis-n4MDN"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/n4MDN/embed.js" charset="utf-8" data-target="#datawrapper-vis-n4MDN"></script><noscript><img src="https://datawrapper.dwcdn.net/n4MDN/full.png" alt="2026年国考分省气泡图 (散点图)" /></noscript></div></div>
+          <div class="scroll-hint">左右滑动查看完整气泡图</div>
           <figcaption><strong>读图提示：</strong>把2026年分省报名规模与竞争比放入同一坐标，比较“报名多”与“竞争激烈”是否重合。气泡大小用于区分招考人数。<span class="source-line">分省数据用于观察地区间相对差异，不能直接解释为某一考生的录取概率；分省与全国最终数据不可混用。</span></figcaption>
         </figure>
 
@@ -654,7 +702,8 @@
 
         <figure class="reveal">
           <div class="figure-top"><span class="figure-id">图 05 / 16省报名规模与同比变化</span><span class="figure-format">Datawrapper · 分组条形图</span></div>
-          <div class="embed-frame"><iframe title="16省的2026年考研报名规模与同比变化" aria-label="分组条形图" id="datawrapper-chart-0siUV" src="https://datawrapper.dwcdn.net/0siUV/1/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; min-width: 100% !important; border: none;" height="1133" data-external="1"></iframe></div>
+          <div class="embed-frame embed-scroll"><iframe title="16省的2026年考研报名规模与同比变化" aria-label="分组条形图" class="wide-chart" id="datawrapper-chart-0siUV" src="https://datawrapper.dwcdn.net/0siUV/1/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; border: none;" height="1133" data-external="1"></iframe></div>
+          <div class="scroll-hint">左右滑动查看完整条形图</div>
           <figcaption><strong>读图提示：</strong>展示图中16个样本省份的2026年考研报名规模及同比变化。该图不是31省完整排名，也不对未公布省份进行估算。<span class="source-line">2026年共有18个省级行政区公布考研报名数据；本图纳入其中16个样本。未公布不等于0，部分已公布地区也可能采用实际参考或赴考口径。</span></figcaption>
         </figure>
       </div>
@@ -671,7 +720,8 @@
 
         <figure class="reveal">
           <div class="figure-top"><span class="figure-id">图 07 / 数据覆盖与可见性</span><span class="figure-format">Datawrapper · 热力矩阵</span></div>
-          <div class="embed-frame"><iframe title="没有数据，也是一种信息：2020—2026年考研报名数据的分省覆盖与可见性" aria-label="Table" id="datawrapper-chart-4TLFv" src="https://datawrapper.dwcdn.net/4TLFv/4/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; min-width: 100% !important; border: none;" height="1502" data-external="1"></iframe></div>
+          <div class="embed-frame embed-scroll"><iframe title="没有数据，也是一种信息：2020—2026年考研报名数据的分省覆盖与可见性" aria-label="Table" class="wide-chart" id="datawrapper-chart-4TLFv" src="https://datawrapper.dwcdn.net/4TLFv/4/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; border: none;" height="1502" data-external="1"></iframe></div>
+          <div class="scroll-hint">左右滑动查看完整表格与全部省份</div>
           <figcaption><strong>读图提示：</strong>31个省级行政区×7年，共217格。深蓝色表示已公布，浅灰色表示未公布；河北连续7年未公布，2026年18省公布、13省未公布。<span class="source-line">来源：工作簿“05_考研分省面板”。北京2020年因口径不同未采用；未公布不等于0，也不代表报考热度低。</span></figcaption>
         </figure>
 
