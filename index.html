@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="数据新闻：热度换了赛道，难度重新分配——青年考试选择的差异与分化">
-  <title>热度换了赛道，难度重新分配｜数据新闻</title>
+  <meta name="description" content="岸上加岸，永恒彼岸：考研降温与国考升温背后的机会结构">
+  <title>岸上加岸，永恒彼岸：考研降温与国考升温背后的机会结构</title>
   <style>
     :root {
       --ink: #15202b;
@@ -198,9 +198,11 @@
     .metric-value {
       margin-top: 8px;
       font-family: Georgia, serif;
-      font-size: clamp(28px, 4vw, 43px);
+      font-size: clamp(25px, 3.2vw, 38px);
       line-height: 1;
       font-weight: 700;
+      letter-spacing: -.02em;
+      white-space: nowrap;
     }
     .metric-value small { font-size: .42em; margin-left: 4px; }
     .metric-delta {
@@ -350,6 +352,40 @@
       font-size: 11px;
     }
 
+    .embed-frame {
+      width: 100%;
+      overflow: hidden;
+      border-radius: 12px;
+      background: #fff;
+    }
+    .embed-frame > div,
+    .embed-frame > iframe {
+      width: 100% !important;
+      min-width: 0 !important;
+      border: 0 !important;
+    }
+    .embed-frame iframe {
+      display: block;
+      width: 100%;
+      min-height: 420px;
+    }
+    .map-embed {
+      overflow: visible;
+      padding: 8px;
+    }
+    .map-embed .flourish-embed {
+      width: 100% !important;
+      min-height: 720px;
+      aspect-ratio: 16 / 10;
+    }
+    .map-embed .flourish-embed iframe {
+      display: block;
+      width: 100% !important;
+      min-width: 0 !important;
+      height: 100% !important;
+      min-height: 720px;
+      border: 0 !important;
+    }
     .two-col {
       display: grid;
       grid-template-columns: 1fr 1fr;
@@ -472,8 +508,13 @@
     @media (max-width: 520px) {
       .metrics { grid-template-columns: 1fr; }
       .topbar-inner { align-items: flex-start; flex-direction: column; gap: 6px; }
+      .map-embed { padding: 0; }
+      .map-embed .flourish-embed,
+      .map-embed .flourish-embed iframe {
+        min-height: 520px;
+        aspect-ratio: 4 / 5;
+      }
       .nav { width: 100%; }
-      .figure-frame { aspect-ratio: 4 / 3; }
       .data-table { display: block; overflow-x: auto; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -490,11 +531,11 @@
     <div class="topbar-inner">
       <div class="brand">数据新闻 <span>/</span> 教育与社会流动</div>
       <nav class="nav" aria-label="页面导航">
-        <a href="#opening">导语</a>
-        <a href="#mechanism">竞争机制</a>
-        <a href="#structure">地区分化</a>
-        <a href="#discourse">媒介叙事</a>
-        <a href="#method">数据方法</a>
+        <a href="#opening">01 规模交汇</a>
+        <a href="#mechanism">02 竞争机制</a>
+        <a href="#structure">03 地区分化</a>
+        <a href="#method">04 数据可见性</a>
+        <a href="#outlook">05 展望2027</a>
         <a href="#references">文献</a>
       </nav>
     </div>
@@ -502,38 +543,36 @@
 
   <div class="hero">
     <div class="hero-inner">
-      <div class="kicker">2020—2026 · 考研与考公数据观察</div>
-      <h1>热度换了赛道，<br><em>难度重新分配</em></h1>
+      <div class="kicker">数据新闻 · 考研与考公</div>
+      <h1>岸上加岸，<br><em>永恒彼岸</em></h1>
       <p class="standfirst">
-        考研报名从474万高点回落至343万，国考过审人数同期升至371.8万。
-        这不是一场简单的“从考研转向考公”，也不是一句“年轻人求稳”能够解释的选择。
-        我们要追问的是：两条通道的报名规模、选拔难度和地区机会，为什么正在朝不同方向变化？
+        2026年，考研报名人数从474万的高点回落至343万，同期国考过审人数上升至371.8万。这并非简单的“由考研转向考公”，也不能只用“年轻人追求稳定”笼统解释。我们需要进一步追问：两条选拔通道的报名规模、选拔难度与区域机会，为何呈现出差异化的变动趋势？
       </p>
       <div class="hero-meta">
-        <span>数据范围：2020—2026</span>
-        <span>主要来源：教育部、国家公务员局及公开资料整理</span>
-        <span>作品形式：滚动式数据新闻</span>
+        <span>2020—2027</span>
+        <span>教育部、国家公务员局及公开资料</span>
+        <span>滚动式数据新闻</span>
       </div>
     </div>
   </div>
 
   <div class="wrap metrics" aria-label="核心数据">
-    <article class="metric">
+    <article class="metric reveal">
       <div class="metric-label">考研报名 · 2023→2026</div>
       <div class="metric-value">474<small>万→343万</small></div>
-      <div class="metric-delta down">减少131万，同比口径连续三年下降</div>
+      <div class="metric-delta down">较2023年峰值减少131万，2024—2026年连续三年下降</div>
     </article>
-    <article class="metric">
+    <article class="metric reveal">
       <div class="metric-label">国考过审 · 2023→2026</div>
       <div class="metric-value">259.77<small>万→371.8万</small></div>
       <div class="metric-delta up">增加112.03万，招录仅增约2.7%</div>
     </article>
-    <article class="metric">
+    <article class="metric reveal">
       <div class="metric-label">国考录用率 · 2026</div>
       <div class="metric-value">1.0<small>%</small></div>
       <div class="metric-delta">按招录3.81万÷过审371.8万计算</div>
     </article>
-    <article class="metric">
+    <article class="metric reveal">
       <div class="metric-label">高校毕业生 · 2026届</div>
       <div class="metric-value">1270<small>万</small></div>
       <div class="metric-delta">预计数；较2020年增加396万</div>
@@ -545,44 +584,18 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div class="section-no">01</div>
-          <div>
-            <h2>两条线交叉了，<br>但故事不在交叉点</h2>
-          </div>
+          <div><h2>国考反超考研：规模交汇不等于等量迁移</h2></div>
         </div>
 
-        <p class="lede reveal">
-          2026年，国考过审人数首次超过考研报名人数。这个“反超”足以成为标题，却不足以成为结论。
-          两条曲线描述的是不同考试、不同统计口径和不同选拔机制；它们交叉，意味着公共关注的相对规模发生变化，
-          并不等于同一批人在两条赛道之间完成了等量迁移。
-        </p>
+        <p class="lede reveal">2026年，国考过审人数首次超过考研报名人数。这一“反超”足以成为新闻标题，却不足以成为分析结论。两条曲线对应的是不同的考试属性、统计口径与选拔机制；它们的交汇，反映的是公共关注重心的相对位移，而非同一批人从一条赛道向另一条赛道的等量迁移。</p>
 
         <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 01 / 全国趋势</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-01-national-trends.svg" alt="待替换：2020—2026年考研报名与国考过审人数双折线图">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>建议呈现2020—2026年考研报名与国考过审两条折线，标注2023年考研峰值、2026年两条线交叉。
-            <span class="source-line">数据口径：考研为报名人数；国考为最终过审人数。两者不可直接等同，来源见文末。</span>
-          </figcaption>
+          <div class="figure-top"><span class="figure-id">图 01 / 全国趋势</span><span class="figure-format">Flourish · 交互折线图</span></div>
+          <div class="embed-frame"><div class="flourish-embed flourish-chart" data-src="visualisation/31297223"></div><noscript><img src="https://public.flourish.studio/visualisation/31297223/thumbnail" width="100%" alt="chart visualization"></noscript></div>
+          <figcaption><strong>读图提示：</strong>在同一时间轴上比较2020—2026年考研报名人数与国考最终过审人数。悬停可查看年度数值，折线标注了2023年考研峰值与2026年的交叉点。<span class="source-line">口径：考研为全国报名人数；国考为全国最终过审人数，两者不是同一统计环节。图表来源：Flourish，数据为公开资料整理。</span></figcaption>
         </figure>
 
-        <aside class="theory reveal">
-          <div class="theory-title">理论入口 · 风险社会</div>
-          <p>
-            贝克用“风险社会”描述现代化进程中不确定性的制度化生产<a class="anchor" href="#ref-1">[1]</a>。
-            在本文里，这不是一句“年轻人焦虑”的标签，而是一个可检验的提问：
-            当市场就业、学历回报和岗位供给都充满不确定时，青年如何给不同通道的风险定价？
-          </p>
-        </aside>
-
-        <div class="pullquote reveal">
-          “热度转移”描述的是规模变化；“难度重新分配”追问的是机会结构。
-          <cite>本文核心论断</cite>
-        </div>
+        <p class="reveal">贝克提出“风险社会”理论，用以阐释现代化进程中风险的制度化生成与不确定性扩散<a class="anchor" href="#ref-1">[1]</a>。在就业市场、学历回报和岗位供给都充满不确定性的当下，青年会如何权衡不同升学与就业通道的风险？宏观报考与招录规模数据仅能勾勒整体趋势，难以捕捉个体在不同发展路径中真实的风险感知、判断逻辑与决策考量。</p>
       </div>
     </section>
 
@@ -590,95 +603,24 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div class="section-no">02</div>
-          <div>
-            <h2>报名降温，不等于门槛降低；<br>报名升温，意味着竞争加剧</h2>
-          </div>
+          <div><h2>报考规模的误区：区分报名热度与真实选拔竞争压力</h2></div>
         </div>
 
-        <p class="reveal">
-          把“报名人数”当作“竞争难度”，是这类报道最常见的误读。现有数据呈现出一个关键反差：
-          考研报名下降的同时，粗口径录取率从2023年的24.23%升至2025年的31.88%；
-          国考报名持续上升，招录规模却基本稳定，2026年招录3.81万人，仅比2023年多0.10万人。
-        </p>
+        <p class="reveal">将报名人数直接等同于竞争难度，是相关讨论中普遍存在的认知误区。现有数据呈现出一个关键反差：考研报名下降的同时，粗口径录取率从2023年的24.23%升至2025年的31.88%；国考过审人数持续上升，招录规模却基本稳定，2026年招录3.81万人，仅比2023年多0.10万人。这意味着，报考热度的变化，并不必然对应真实选拔竞争压力的同步变化。</p>
 
         <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 02 / 报名端与选拔端</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-02-entry-and-selection.svg" alt="待替换：考研报名与录取率、国考过审与录用率对照图">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>用左右对照展示两条赛道“报名端”和“选拔端”的不同走势。
-            <span class="source-line">注意：考研录取率分子含推免，为粗口径；2026年考研录取数未公布，机构预测不得与官方序列连成实线。</span>
-          </figcaption>
+          <div class="figure-top"><span class="figure-id">图 02A / 报名端</span><span class="figure-format">Datawrapper · 双折线图</span></div>
+          <div class="embed-frame"><iframe title="报名端｜考研报名人数下降，国考过审人数上升" aria-label="Line chart" id="datawrapper-chart-Wv41o" src="https://datawrapper.dwcdn.net/Wv41o/2/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; min-width: 100% !important; border: none;" height="464" data-external="1"></iframe></div>
+          <figcaption><strong>读图提示：</strong>比较两条赛道的报名端规模变化：考研报名自2023年峰值回落，国考最终过审人数同期上升。<span class="source-line">口径：考研为报名人数，国考为最终过审人数；只能说明同期规模此消彼长，不能识别个体迁移。</span></figcaption>
         </figure>
-
-        <div class="theory reveal">
-          <div class="theory-title">理论入口 · 文凭筛选</div>
-          <p>
-            阿罗提出教育具有“筛选”功能<a class="anchor" href="#ref-2">[2]</a>；比尔斯进一步区分了文凭作为信号和筛选装置的作用<a class="anchor" href="#ref-3">[3]</a>。
-            据此，读研的收益不能只看“学历更高”，还要看它是否真正改善了岗位匹配与就业位置。
-            这一理论能解释为什么报名规模会随预期回报变化，但本页数据不能单独证明学历回报下降的因果关系。
-          </p>
-        </div>
-
-        <table class="data-table reveal">
-          <thead>
-            <tr>
-              <th>指标</th>
-              <th>2023年</th>
-              <th>2026年</th>
-              <th>变化</th>
-              <th>新闻解释</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>考研报名</td>
-              <td class="num">474万</td>
-              <td class="num">343万</td>
-              <td class="num">−131万</td>
-              <td>报名端明显收缩</td>
-            </tr>
-            <tr>
-              <td>国考过审</td>
-              <td class="num">259.77万</td>
-              <td class="num">371.8万</td>
-              <td class="num">+112.03万</td>
-              <td>报名端持续扩张</td>
-            </tr>
-            <tr>
-              <td>国考招录</td>
-              <td class="num">3.71万</td>
-              <td class="num">3.81万</td>
-              <td class="num">+0.10万</td>
-              <td>供给基本稳定</td>
-            </tr>
-            <tr>
-              <td>高校毕业生</td>
-              <td class="num">1158万</td>
-              <td class="num">1270万</td>
-              <td class="num">+112万</td>
-              <td>教育—就业转换压力扩大</td>
-            </tr>
-          </tbody>
-        </table>
 
         <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 03 / 相对规模</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-03-graduates-ratio.svg" alt="待替换：考研报名和国考过审相对高校毕业生规模变化图">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>以高校毕业生规模为柱形背景，叠加“每100名毕业生对应的考试报名规模”。
-            <span class="source-line">2020→2026：考研39.0%→27.0%，国考16.4%→29.3%。分子含往届生，不能读作应届生参与率。</span>
-          </figcaption>
+          <div class="figure-top"><span class="figure-id">图 02B / 选拔端</span><span class="figure-format">Datawrapper · 录取与录用比例</span></div>
+          <div class="embed-frame"><iframe title="选拔端｜考研录取率回升，国考录用率持续走低" aria-label="Line chart" id="datawrapper-chart-F0qgD" src="https://datawrapper.dwcdn.net/F0qgD/1/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; min-width: 100% !important; border: none;" height="463" data-external="1"></iframe></div>
+          <figcaption><strong>读图提示：</strong>将报名规模与选拔结果分开阅读。考研粗口径录取率回升，并不意味着具体院校或专业更容易；国考录用比例下降则反映过审人数增长快于招录规模。<span class="source-line">口径：考研录取率分子含推免；国考录用率按招录人数÷最终过审人数计算。机构预测值不得并入官方实线。</span></figcaption>
         </figure>
+
+        <p class="reveal">阿罗的教育筛选理论指出教育具有筛选功能<a class="anchor" href="#ref-2">[2]</a>，比尔斯后续发展这一思路，区分了文凭作为能力信号与筛选机制的不同作用<a class="anchor" href="#ref-3">[3]</a>。由于雇主难以直接观测求职者真实能力，文凭便成为劳动力市场中重要的筛选凭证。青年个体在权衡升学选择时，会评估“读研”这一投入能否改善自身就业处境、以获得更好岗位匹配。预期回报的变动，会直接作用于报考行为，驱动报名规模上升或回落。</p>
       </div>
     </section>
 
@@ -686,168 +628,69 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div class="section-no">03</div>
-          <div>
-            <h2>同一场考试，<br>不同的地区机会结构</h2>
-          </div>
+          <div><h2>统一招录标准之下：地区竞争的分化与差异</h2></div>
         </div>
 
-        <p class="reveal">
-          全国竞争比把差异压成一个数字；分省数据却显示，“报名多”和“竞争最激烈”并不重合。
-          2026年国考中，广东报名31.64万人居首，竞争比80.6，排名第14；北京报名22.56万人，竞争比137.9，居首；
-          贵州报名8.53万人，竞争比却达到114.5，排名第2。
-        </p>
+        <p class="reveal">全国层面的竞争比是一个聚合均值，抹平了区域之间的机会结构差异。而分省数据显示：报考规模最大的地区，未必是竞争压力最高的地区。在2026年国考中，广东报考人数为31.64万人，位列全国第一，竞争比为80.6，仅排第14位；北京报考人数22.56万人，竞争比137.9，位居全国首位；贵州报考规模仅8.53万人，竞争比却达到114.5，排名第2。这说明全国指标掩盖了个体面临的区域报考差异，岗位供给、区域报考偏好则共同塑造了国考考生差异化竞争格局。</p>
 
         <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 04 / 地区机会矩阵</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-04-opportunity-matrix.svg" alt="待替换：2026年国考分省报名规模与竞争比机会矩阵">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>横轴为报名人数、纵轴为竞争比、气泡大小为招考人数，制作“高报名—高竞争”等四象限矩阵。
-            <span class="source-line">分省合格人数为报名截止时点统计，31省合计302.5万；全国过审371.8万来自资格审查结束后的官方口径，不能混用。</span>
-          </figcaption>
+          <div class="figure-top"><span class="figure-id">图 04A / 分省竞争地图</span><span class="figure-format">Flourish · 可切换年份地图</span></div>
+          <div class="embed-frame map-embed"><div class="flourish-embed flourish-map" data-src="visualisation/31303836"></div><noscript><img src="https://public.flourish.studio/visualisation/31303836/thumbnail" width="100%" alt="map visualization"></noscript></div>
+          <figcaption><strong>读图提示：</strong>拖动年份滑块，观察2020—2026年分省竞争比变化；悬停可查看各省年度数值。地图适合识别区域差异，不宜据此判断个体录取概率。<span class="source-line">竞争比＝合格人数÷招考人数。31省合格人数302.5万为报名截止时点统计，与全国最终过审371.8万口径不同。</span></figcaption>
         </figure>
 
-        <div class="theory reveal">
-          <div class="theory-title">理论入口 · 劳动力市场分割</div>
-          <p>
-            多林格尔和皮奥里指出，内部劳动力市场的岗位配置、工资和晋升更多由组织规则而非即时市场供求决定<a class="anchor" href="#ref-4">[4]</a>。
-            公共部门岗位具有稳定的制度入口，但地区间岗位数量、职位结构和可替代机会不同。
-            因此，考公热不是抽象的“稳定崇拜”，而是不同劳动力市场条件下形成的选择差异。
-          </p>
-        </div>
+        <figure class="reveal">
+          <div class="figure-top"><span class="figure-id">图 04B / 2026年分省气泡图</span><span class="figure-format">Datawrapper · 气泡图</span></div>
+          <div class="embed-frame"><div style="min-height:1057px" id="datawrapper-vis-n4MDN"><script type="text/javascript" defer src="https://datawrapper.dwcdn.net/n4MDN/embed.js" charset="utf-8" data-target="#datawrapper-vis-n4MDN"></script><noscript><img src="https://datawrapper.dwcdn.net/n4MDN/full.png" alt="2026年国考分省气泡图 (散点图)" /></noscript></div></div>
+          <figcaption><strong>读图提示：</strong>把2026年分省报名规模与竞争比放入同一坐标，比较“报名多”与“竞争激烈”是否重合。气泡大小用于区分招考人数。<span class="source-line">分省数据用于观察地区间相对差异，不能直接解释为某一考生的录取概率；分省与全国最终数据不可混用。</span></figcaption>
+        </figure>
+
+        <p class="reveal">多林格尔和皮奥里指出，内部劳动力市场的岗位配置、工资水平与晋升路径，主要由组织规则和制度结构决定，而非单纯取决于即时市场供求<a class="anchor" href="#ref-4">[4]</a>。公共部门就业具有较强的稳定属性，并在不同地区之间形成岗位数量、结构分布与替代机会的差异。因此，青年选择报考公考，既可能出于对稳定就业的偏好，也可能受到地区机会结构和岗位条件的影响；仅依靠现有宏观数据尚难以分离个体偏好与地区结构这两类解释机制。</p>
 
         <div class="two-col reveal">
-          <article class="card">
-            <h3>大报名量，不一定最高竞争</h3>
-            <p>广东报名31.64万人，竞争比80.6；四川报名15.05万人，竞争比63.2。岗位供给规模会改变报名人数与竞争强度之间的关系。</p>
-          </article>
-          <article class="card">
-            <h3>小报名量，也可能高度拥挤</h3>
-            <p>贵州报名8.53万人，竞争比114.5；山西报名12.88万人，竞争比108.2。有限岗位叠加地域和职位条件，会放大竞争。</p>
-          </article>
+          <article class="card"><h3>大报名量，不等于高强度竞争</h3><p>广东报名31.64万人，竞争比80.6；四川报名15.05万人，竞争比63.2。岗位供给规模会改变报名人数与竞争强度之间的关系。</p></article>
+          <article class="card"><h3>小报名量，也可能高度拥挤</h3><p>贵州报名8.53万人，竞争比114.5；山西报名12.88万人，竞争比108.2。有限岗位叠加地域和职位条件，也有可能会放大竞争强度。</p></article>
         </div>
 
         <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 05 / 已公布省份变化</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-05-provincial-ky.svg" alt="待替换：2026年已公布18省考研报名及同比变化图">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>展示已公布18省的2026年考研报名规模与同比变化，未公布13省以灰色层单独标注。
-            <span class="source-line">18省合计205.15万，占全国343万的59.8%。不能据此制作31省完整排名或填色地图。</span>
-          </figcaption>
+          <div class="figure-top"><span class="figure-id">图 05 / 16省报名规模与同比变化</span><span class="figure-format">Datawrapper · 分组条形图</span></div>
+          <div class="embed-frame"><iframe title="16省的2026年考研报名规模与同比变化" aria-label="分组条形图" id="datawrapper-chart-0siUV" src="https://datawrapper.dwcdn.net/0siUV/1/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; min-width: 100% !important; border: none;" height="1133" data-external="1"></iframe></div>
+          <figcaption><strong>读图提示：</strong>展示图中16个样本省份的2026年考研报名规模及同比变化。该图不是31省完整排名，也不对未公布省份进行估算。<span class="source-line">2026年共有18个省级行政区公布考研报名数据；本图纳入其中16个样本。未公布不等于0，部分已公布地区也可能采用实际参考或赴考口径。</span></figcaption>
         </figure>
-
-        <div class="boundary reveal">
-          <h3>因果边界</h3>
-          <ul>
-            <li>这些数据可以证明规模与竞争结构的差异，不能证明某省考生“更求稳”。</li>
-            <li>要解释地区差异，还需岗位层级、专业限制、薪酬、产业机会和考生来源地数据。</li>
-            <li>省考仅整理13省，且报名、过审、缴费口径不一，不能做全国31省横比。</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="discourse">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <div class="section-no">04</div>
-          <div>
-            <h2>议题如何被讲述：<br>从“上岸”到“机会结构”</h2>
-          </div>
-        </div>
-
-        <p class="reveal">
-          考试数据说明“发生了什么”，媒介分析追问“公众如何理解它”。
-          议程设置研究指出，新闻的选择、数量和位置会影响公众对议题重要性的判断<a class="anchor" href="#ref-5">[5]</a>；
-          框架分析则强调，同一事实可以被组织成不同的意义<a class="anchor" href="#ref-6">[6]</a>。
-          因而，“考研降温”既可以被讲成青年努力程度下降，也可以被讲成教育投资预期与机会结构的变化。
-        </p>
-
-        <div class="theory reveal">
-          <div class="theory-title">可执行的传播学增补</div>
-          <p>
-            建议抽取2023—2026年官方媒体、市场化媒体和平台内容各30篇，按“归因方式、叙事主体、情感基调、证据类型、行动指向”编码。
-            现有论文已对短视频中的“考研人”形象进行过观察，发现“苦读僧”“追梦人”“记录者”等形象，并指出备考者借助短视频进行自我呈现与社会互动<a class="anchor" href="#ref-7">[7]</a>。
-            本作品可以沿用这一研究视角，但需要另行完成自己的样本采集与编码。
-          </p>
-        </div>
-
-        <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 06 / 媒介框架编码</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-06-media-frames.svg" alt="待替换：考研考公议题媒介框架编码结果图">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>可放置媒介内容分析结果：不同来源的归因框架占比、典型标题词频或叙事主体分布。
-            <span class="source-line">制作说明：本图需要后续采集与编码，不得用现有工作簿数据推算；正式发布时必须写明样本量、时间窗与编码规则。</span>
-          </figcaption>
-        </figure>
-
-        <div class="pullquote reveal">
-          好的数据新闻不只回答“多少人在考”，还要让读者看见：哪些解释被媒体反复使用，哪些结构性问题被叙事遮蔽。
-        </div>
       </div>
     </section>
 
     <section id="method">
       <div class="wrap">
         <div class="section-head reveal">
-          <div class="section-no">05</div>
-          <div>
-            <h2>数据新闻的伦理：<br>把不确定性放进画面</h2>
-          </div>
+          <div class="section-no">04</div>
+          <div><h2>可见与不可见的数据：不确定性如何进入可视化叙事</h2></div>
         </div>
 
-        <p class="reveal">
-          数据可视化并不天然客观。它有选择、缩放、归类和省略，因而也具有修辞性。
-          甘尼迪、韦伯和恩格布雷特森讨论过新闻数据可视化与透明度之间的关系，强调新闻生产过程的公开与不确定性说明<a class="anchor" href="#ref-8">[8]</a>。
-          在本作品中，透明度不是页尾的一行小字，而是叙事结构的一部分。
-        </p>
+        <p class="reveal">数据可视化并非天然客观，选择、缩放、归类与省略等环节，都会赋予其修辞属性。肯尼迪、韦伯与恩格布雷森在讨论数据新闻可视化的透明度时提出，新闻生产应当公开数据流程、主动说明不确定性<a class="anchor" href="#ref-5">[5]</a>。数据公开与不公开共同构成信息全貌：公开的数据提供可观测的报考规模、竞争强度等经验证据；而数据未公开，也不是简单的信息缺失，它同样是重要的研究线索——体现了统计口径差异、信息披露规则的边界。</p>
 
         <figure class="reveal">
-          <div class="figure-top">
-            <span class="figure-id">图 07 / 数据覆盖与口径</span>
-            <span class="figure-format">建议尺寸 1600 × 900 · SVG/PNG</span>
-          </div>
-          <div class="figure-frame">
-            <img src="./assets/images/fig-07-data-coverage.svg" alt="待替换：考研分省数据覆盖度与统计口径说明图">
-          </div>
-          <figcaption>
-            <strong>图注占位：</strong>建议制作31省×7年覆盖矩阵，蓝色表示已公布、灰色表示未公布，并标注国考与考研口径差异。
-            <span class="source-line">考研面板217格中已公布147格、未公布70格；2026年18省公布、13省未公布；河北连续7年未公布。</span>
-          </figcaption>
+          <div class="figure-top"><span class="figure-id">图 07 / 数据覆盖与可见性</span><span class="figure-format">Datawrapper · 热力矩阵</span></div>
+          <div class="embed-frame"><iframe title="没有数据，也是一种信息：2020—2026年考研报名数据的分省覆盖与可见性" aria-label="Table" id="datawrapper-chart-4TLFv" src="https://datawrapper.dwcdn.net/4TLFv/4/" scrolling="no" frameborder="0" loading="lazy" style="width: 100%; min-width: 100% !important; border: none;" height="1502" data-external="1"></iframe></div>
+          <figcaption><strong>读图提示：</strong>31个省级行政区×7年，共217格。深蓝色表示已公布，浅灰色表示未公布；河北连续7年未公布，2026年18省公布、13省未公布。<span class="source-line">来源：工作簿“05_考研分省面板”。北京2020年因口径不同未采用；未公布不等于0，也不代表报考热度低。</span></figcaption>
         </figure>
 
-        <div class="boundary reveal">
-          <h3>发布前必须守住的六条</h3>
-          <ul>
-            <li>缺失值不填0、不插值、不按全国比例推算。</li>
-            <li>报名人数、过审人数、实考人数、录取人数分别标注。</li>
-            <li>2026年考研录取129万与37.6%为机构预测，必须标“预测”，不得并入官方实线。</li>
-            <li>国考分省合格合计302.5万与全国过审371.8万时间口径不同。</li>
-            <li>考研、国考、省考存在重复报考，规模只能比较，不能相加。</li>
-            <li>“每100名毕业生对应报名规模”不是应届生参与率。</li>
-          </ul>
+        <p class="reveal">值得注意的是，河北省连续七年未公布考研报名数据。2026年，18省已公布考研报名数据，13省未公布。</p>
+      </div>
+    </section>
+
+    <section id="outlook">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="section-no">05</div>
+          <div><h2>展望2027：赛道还会继续变化吗？</h2></div>
         </div>
 
-        <h3 class="reveal">最后的问题，不该只落在个人身上</h3>
-        <p class="reveal">
-          如果两条赛道的报名规模此消彼长，而难度并未下降，那么报道的终点不应止于“青年应理性选择”。
-          更值得追问的是：稳定岗位为何成为稀缺资源？不同地区的机会如何分配？
-          教育、就业和公共部门招录之间，怎样形成更可预期的转换通道？
-        </p>
+        <p class="reveal">据统计，2027年全国硕士研究生招生考试报名人数为347万。教育部印发通知，提出稳定扩大升学招录规模；同年国考计划招录3.57万人，资格审查通过人数达345万，报录比约97:1。</p>
+
+        <p class="reveal">考研与公考，是青年寻找出路的一处岸。可岸之外还有岸，终点并非静止的彼岸。报考数字的起伏，不只是一串竞争指标的波动，更是青年群体在升学、就业选择之间持续调整的缩影。招录规模的扩容、岗位结构的调整、信息披露的差异，共同重塑着这条赛道的竞争图景。我们很难用单一的“变热”或“降温”去概括它的走向。</p>
+
+        <p class="reveal">当我们持续观测考研、国考的竞争格局时，也应当警惕用简单数字去解读青年选择的惯性。未来赛道如何演变，既取决于政策供给与岗位结构的持续调整，也和青年的职业预期、地方产业机会紧密绑定。竞争的故事，从来不止是报名人数的故事。</p>
       </div>
     </section>
 
@@ -855,50 +698,56 @@
       <div class="wrap">
         <div class="section-head reveal">
           <div class="section-no">参</div>
-          <div>
-            <h2>参考文献与数据出处</h2>
-          </div>
+          <div><h2>参考文献与数据出处</h2></div>
         </div>
 
         <h3>理论文献</h3>
         <ol class="ref-list reveal">
-          <li id="ref-1">Beck, U. (1992). <em>Risk Society: Towards a New Modernity</em>. Sage. <a href="https://searchworks.stanford.edu/view/2511734" target="_blank" rel="noopener">馆藏记录</a></li>
+          <li id="ref-1">Beck, U. (1992). <em>Risk Society: Towards a New Modernity</em>. Sage. <a href="https://uk.sagepub.com/shop/buy-a-book/risk-society-1-203184" target="_blank" rel="noopener">出版社记录</a></li>
           <li id="ref-2">Arrow, K. J. (1973). Higher education as a filter. <em>Journal of Public Economics</em>, 2(3), 193–216. <a href="https://doi.org/10.1016/0047-2727(73)90013-3" target="_blank" rel="noopener">DOI</a></li>
           <li id="ref-3">Bills, D. B. (2003). Credentials, signals, and screens: Explaining the relationship between schooling and job assignment. <em>Review of Educational Research</em>, 73(4), 441–469. <a href="https://doi.org/10.3102/00346543073004441" target="_blank" rel="noopener">DOI</a></li>
-          <li id="ref-4">Doeringer, P. B., &amp; Piore, M. J. (1971). <em>Internal Labor Markets and Manpower Analysis</em>. M. E. Sharpe. <a href="https://api.pageplace.de/preview/DT0400.9781000122572_A40333238/preview-9781000122572_A40333238.pdf" target="_blank" rel="noopener">出版社预览</a></li>
-          <li id="ref-5">McCombs, M. E., &amp; Shaw, D. L. (1972). The agenda-setting function of mass media. <em>Public Opinion Quarterly</em>, 36(2), 176–187. <a href="https://doi.org/10.1086/267990" target="_blank" rel="noopener">DOI</a></li>
-          <li id="ref-6">Goffman, E. (1974). <em>Frame Analysis: An Essay on the Organization of Experience</em>. Harvard University Press. <a href="https://search.library.wisc.edu/catalog/999579349002121" target="_blank" rel="noopener">馆藏记录</a></li>
-          <li id="ref-7">陈璐颖、林可（2024）：《短视频中的“考研人”形象建构及其社会互动研究》，《中国青年社会科学》2024年第3期。<a href="https://xb.cyu.edu.cn/zxqk/gqml/202411/W020241113575227680015.pdf" target="_blank" rel="noopener">原文PDF</a></li>
-          <li id="ref-8">Kennedy, H., Weber, W., &amp; Engebretsen, M. (2020). Data visualization and transparency in the news. In <em>Data Visualization in Society</em> (pp. 169–186). Amsterdam University Press. <a href="https://doi.org/10.1515/9789048543137-015" target="_blank" rel="noopener">DOI</a></li>
+          <li id="ref-4">Doeringer, P. B., &amp; Piore, M. J. (1971). <em>Internal Labor Markets and Manpower Analysis</em>. Heath. <a href="https://ils.bib.uclouvain.be/uclouvain/documents/129426" target="_blank" rel="noopener">馆藏记录</a></li>
+          <li id="ref-5">Kennedy, H., Weber, W., &amp; Engebretsen, M. (2020). Data visualization and transparency in the news. In <em>Data Visualization in Society</em> (pp. 169–186). Amsterdam University Press. <a href="https://doi.org/10.1515/9789048543137-015" target="_blank" rel="noopener">DOI</a></li>
         </ol>
 
-        <h3>主要数据来源</h3>
-        <ol class="ref-list reveal">
-          <li>教育部（中国研究生招生信息网转载）：《教育部部署2026年全国硕士研究生招生考试安全工作》。<a href="https://yz.chsi.com.cn/kyzx/jybzc/202511/20251124/2293442260.html" target="_blank" rel="noopener">原文</a></li>
-          <li>新华网：《国考首次打破35岁限制！有“大龄”考生说“感到十分幸运”》。<a href="https://app.xinhuanet.com/news/article.html?articleId=4cbcebf5dc4fbbcbf2c87c25e0a487c0" target="_blank" rel="noopener">原文</a></li>
-          <li>国家公务员局相关公告及公开报道；全国过审、招录与实考数据见工作簿“01_全国年度主表”。</li>
-          <li>华图教育：《2026国家公务员每日报名人数汇总》，用于分省报名与合格人数统计。<a href="https://wuhu.huatu.com/zw/bmrs/2026.html" target="_blank" rel="noopener">原文</a></li>
-          <li>MBAChina：《18个省市26考研报名人数公开！多地下降，仅1地小幅上涨》。<a href="https://www.mbachina.com/html/mbachina/202601/639809.html" target="_blank" rel="noopener">原文</a></li>
-          <li>羊城晚报：《2026公务员联考明日开考：招录12.6万人，报考586万，平均47人争1岗》。<a href="https://6nis.ycwb.com/app/template/displayTemplate/news/newsDetail/100009/54007818.html" target="_blank" rel="noopener">原文</a></li>
-        </ol>
-
-        <p class="note reveal">
-          说明：页面数值来自用户提供的《考研考公数据工作簿_2020-2026》及其“12_数据来源清单”。
-          理论文献仅用于建立解释框架，不构成对上述数据因果关系的直接证明。
-        </p>
+        <h3>数据来源</h3>
+        <ul class="ref-list reveal">
+          <li>教育部：《2027年全国硕士研究生招生考试安全工作视频会召开》，2026年11月13日。<a href="https://www.moe.gov.cn/jyb_xwfb/gzdt_gzdt/moe_1485/202611/t20261113_1458104.html" target="_blank" rel="noopener">原文</a></li>
+          <li>教育部：《教育部关于做好2027届全国普通高校毕业生就业工作的通知》，2026年12月7日。<a href="https://www.moe.gov.cn/srcsite/A15/s3265/202612/t20261207_1461218.html" target="_blank" rel="noopener">原文</a></li>
+          <li>国家公务员局：《中央机关及其直属机构2027年度考试录用公务员网上报名与资格审查工作结束》。<a href="http://bm.scs.gov.cn/pp/gkweb/core/web/ui/business/article/articledetail.html?ArticleId=8a81f6d1a15e545a01a177de215b78e0" target="_blank" rel="noopener">原文</a></li>
+          <li>2020—2026年考试规模与分省数据：用户提供工作簿及页面现有图表；图07来源为“05_考研分省面板”。</li>
+        </ul>
       </div>
     </section>
   </main>
 
   <footer>
     <div class="wrap">
-      <span>热度换了赛道，难度重新分配 · 数据新闻页面模板</span>
-      <span>静态页面 · 无外部框架依赖 · 可直接部署至 GitHub Pages</span>
+      <span>岸上加岸，永恒彼岸 · 数据新闻</span>
+      <span>静态页面 · 交互图表 · 可直接部署至 GitHub Pages</span>
     </div>
   </footer>
 
   <button class="back-top" id="backTop" aria-label="返回顶部">↑</button>
 
+  <script async src="https://public.flourish.studio/resources/embed.js"></script>
+  <script>
+(function () {
+  function bindDatawrapperHeight() {
+    window.addEventListener('message', function (event) {
+      var heights = event.data && event.data['datawrapper-height'];
+      if (!heights) return;
+      document.querySelectorAll('iframe[data-external="1"]').forEach(function (iframe) {
+        var height = heights[iframe.id];
+        if (height && iframe.contentWindow === event.source) {
+          iframe.style.height = height + 'px';
+        }
+      });
+    });
+  }
+  bindDatawrapperHeight();
+})();
+</script>
   <script>
     (function () {
       const progress = document.getElementById('progress');
